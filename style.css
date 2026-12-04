@@ -1,0 +1,27 @@
+p {
+    color: #cad2c5;
+
+}
+body {
+    background-color: #52796f;
+}
+h1{
+    color: #2f3e46;
+    background-color:#84a98c ;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 800;
+
+
+}
+img{
+    width: 10%;
+    height: auto;
+    border: solid 7px #84a98c;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10%;
+}
+
+
