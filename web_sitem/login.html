@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rezervasyon | PANKROMA CAFE</title>
+    <link rel="icon" href="images/pankromaicon.png">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+    <header class="ust-kisim">
+        <div class="logo-baslik">
+            <img src="images/pankromaicon.png" alt="Pankroma Cafe Logo" width="70">
+            <h1>PANKROMA CAFE</h1>
+        </div>
+        <nav class="menu">
+            <a href="index.html">Anasayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="urunler.html">Menü</a>
+            <a href="iletisim.html">İletişim</a>
+            <a href="login.html">Rezervasyon</a>
+        </nav>
+    </header>
+
+   
+    <section class="sayfa-baslik">
+        <h2>Rezervasyon Formu</h2>
+        <p>Keyifli bir mola için yerinizi şimdiden ayırtın.</p>
+    </section>
+<br><br><br>
+    <main class="krem-alan">
+        <form action="kayit.html" method="get" class="form-kutusu">
+            <label for="Ad Soyad">Ad Soyad</label>
+            <input type="text" id="Ad Soyad">
+            <br><br><br>
+
+
+            <label>Masa Seçiminiz</label>
+            <br>
+            <div>
+                <input type="radio" name="masa" id="ic">
+                <label for="ic">İç Mekan</label>
+                <input type="radio" name="masa" id="bahce">
+                <label for="bahce">Bahçe</label>
+            </div>
+            <br>
+
+            <label for="tarih">Rezervasyon Tarihi</label>
+            <input type="date" id="tarih">
+            <br><br><br>
+<br>
+            <input type="submit" value="Rezervasyon Yap" class="buton-yesil">
+        </form>
+    </main>
+
+</body>
+</html>
