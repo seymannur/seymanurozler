@@ -1,0 +1,164 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #F7EAE0;
+    color: #1D4533;
+}
+
+.ust-kisim {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #1D4533;
+    color: #F7EAE0;
+    border-bottom: 1px solid #1D4533;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-baslik {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-baslik h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+    margin-top: 0;
+    padding-right: 60px;
+    padding-left: 60px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #F7EAE0;
+    font-weight: bold;
+    font-size: 16px;
+    padding-left: 60px;
+    text-align: center;
+    padding: 10px 20px;   
+    border-radius: 30px; 
+}
+
+.menu a:hover {
+   background-color: rgba(25, 219, 74, 0.333);
+}
+.icerik-alani {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 30px 50px;
+    gap: 40px;
+    background-color: #F7EAE0;
+    color: #1D4533;
+    padding-right: 60px;
+    padding-left: 60px;
+}
+
+.sol-yazi {
+    flex: 1;
+}
+
+.sol-yazi h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.sol-yazi p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.sag-resim {
+    flex: 1;
+    text-align: right;
+}
+
+.sag-resim img {
+    max-width: 100%;
+    width: 450px;
+    border-radius: 15px;
+    padding-right: 60px;
+}
+
+.sayfa-baslik {
+
+    color: #1D4533;
+    padding: 10px 4%;
+}
+
+.sayfa-baslik h2 {
+    margin: 0 0 10px 0;
+    font-size: 36px;
+}
+
+.sayfa-baslik p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.krem-alan {
+    padding: 50px;
+    background-color: #F7EAE0;
+    padding-left: 60px;
+    padding-right: 60px;
+    
+}
+
+.urun-tablo {
+    width: 93%;
+ 
+    border-radius: 10px;
+    overflow: hidden;
+    margin: auto;
+
+}
+
+.urun-tablo th,
+.urun-tablo td {
+    border: 1px solid #1D4533;
+    padding: 12px;
+  
+}
+
+.urun-tablo th {
+    background-color: #1D4533;
+    color: #F7EAE0;
+}
+.ozellikler {
+    padding: 0px 60px; 
+}
+.krem-alan {
+   
+    padding: 12px;
+    text-align: left;
+
+.form-kutusu {
+    
+    border:3px solid #1D4533;
+    background-color: #528659;
+    margin-left: 50px;
+    padding: 25px;
+    width: 400px;
+    border-radius:10px ;
+}
+form-kutusu input [type=text],
+form-kutusu input [type-date] {
+    width: 80%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background-color: #F7EAE0;
+    color: #1D4533;
+    font-size: 14px;
+}
+}
